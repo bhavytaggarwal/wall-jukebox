@@ -1,0 +1,53 @@
+{
+  "_comment": "Example only. The real posters.json is written by --map and is gitignored. Corners are in wall coordinates (0-1 across each face), which is what makes this survive moving the projector.",
+  "posters": [
+    {
+      "poster_id": "havana",
+      "face_id": "right",
+      "quad": [
+        [
+          0.08,
+          0.12
+        ],
+        [
+          0.3,
+          0.1
+        ],
+        [
+          0.31,
+          0.42
+        ],
+        [
+          0.09,
+          0.44
+        ]
+      ],
+      "media": "media/havana.mp3",
+      "title": "Havana"
+    },
+    {
+      "poster_id": "shape-of-you",
+      "face_id": "left",
+      "quad": [
+        [
+          0.52,
+          0.55
+        ],
+        [
+          0.74,
+          0.53
+        ],
+        [
+          0.75,
+          0.86
+        ],
+        [
+          0.53,
+          0.88
+        ]
+      ],
+      "media": "media/shape-of-you.mp3",
+      "title": "Shape of You"
+    }
+  ]
+}

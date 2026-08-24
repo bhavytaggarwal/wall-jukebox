@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+
+# Your posters and your audio. The repo ships code and an example config.
+media/
+config/calibration.json
+config/posters.json
+
+.DS_Store
